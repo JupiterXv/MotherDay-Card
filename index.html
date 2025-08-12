@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Mother's Day</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap');
+    body {
+        margin: 0;
+        font-family: 'Mitr', sans-serif;
+        background-color: #cce7ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        position: relative;
+        overflow: hidden;
+    }
+    .mitr-extralight {
+  font-family: "Mitr", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.mitr-light {
+  font-family: "Mitr", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.mitr-regular {
+  font-family: "Mitr", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.mitr-medium {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.mitr-semibold {
+  font-family: "Mitr", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.mitr-bold {
+  font-family: "Mitr", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+    /* Background decorations */
+    .bg-heart {
+        position: absolute;
+        font-size: 24px;
+        z-index: -1;
+        opacity: 5;
+        animation: float 6s infinite ease-in-out;
+    }
+    
+    .bg-heart.white {
+        color: rgba(255,255,255,0.5);
+    }
+    
+    .bg-heart.red {
+        color: rgba(255, 50, 50, 0.4);
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(10deg); }
+    }
+
+    .card-container {
+        width: 90%;
+        max-width: 400px;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .page {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        text-align: center;
+        min-height: 300px;
+    }
+
+    .page.active {
+        display: flex;
+        animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 5;}
+    }
+
+    .page img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .message-box {
+        border: 1px solid #4caf50;
+        background-color: #f0fff0;
+        padding: 20px;
+        border-radius: 8px;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px;
+        background-color: #e6f7ff;
+        border-top: 1px solid #d0ebff;
+    }
+
+    button {
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background-color: #4cafef;
+        color: white;
+        font-size: 14px;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+    button:hover {
+        background-color: #3a99d8;
+    }
+
+    h2 {
+        color: #4cafef;
+        margin-bottom: 20px;
+        font-weight: 500;
+    }
+
+    /* Heart positions */
+    .h1 { top:10%; left:10%; font-size:40px; animation-delay: 0s; }
+    .h2 { top:20%; right:15%; font-size:30px; animation-delay: 1s; }
+    .h3 { bottom:15%; left:15%; font-size:35px; animation-delay: 2s; }
+    .h4 { bottom:25%; right:10%; font-size:25px; animation-delay: 3s; }
+    .h5 { top:15%; right:20%; font-size:28px; animation-delay: 0.5s; }
+    .h6 { bottom:20%; left:20%; font-size:32px; animation-delay: 1.5s; }
+    .h7 { top:30%; left:15%; font-size:22px; animation-delay: 2.5s; }
+    .h8 { bottom:30%; right:15%; font-size:38px; animation-delay: 0.8s; }
+</style>
+</head>
+<body>
+
+<!-- Background hearts - สีขาวและสีแดงสลับกัน -->
+<div class="bg-heart white h1">❤</div>
+<div class="bg-heart red h2">❤</div>
+<div class="bg-heart white h3">❤</div>
+<div class="bg-heart red h4">❤</div>
+<div class="bg-heart white h5">❤</div>
+<div class="bg-heart red h6">❤</div>
+<div class="bg-heart white h7">❤</div>
+<div class="bg-heart red h8">❤</div>
+
+<div class="card-container">
+    <!-- หน้า 1 -->
+    <div class="page active">
+        <h2>Happy Mother's Day</h2>
+        <img src="https://media.discordapp.net/attachments/879550799561244724/1404634329748869211/Lovepik_com-400369183-mothers-day.png?ex=689be729&is=689a95a9&hm=560106d604fba50fbf773fbbf5e7aebf46a3fd601bcb51b3c65a550ffae574bc&=&format=webp&quality=lossless&width=1392&height=928" alt="รูปแม่">
+        <p style="color:#555;">สุขสันต์วันแม่ค้าบ ❤️🌼</p>
+    </div>
+
+    <!-- หน้า 2 -->
+    <div class="page ">
+        <div class="message-box">
+            สุขสันต์วันแม่นะค้าบ ❤️🌼<br>
+            น้องฟิล์มขอให้แม่สุขภาพร่างกายแข็งแรง มีความสุขมากๆ<br>
+            รักแม่นะค้าบ💖
+        </div>
+        <img src="https://media.discordapp.net/attachments/879550799561244724/1404757755906101268/meowwah.gif?ex=689c5a1c&is=689b089c&hm=c89e30d3fe27e433159e117863c09c3d049e81af0af17b5ca298dd782c221d26&=" alt="">
+    </div>
+    
+
+    <!-- หน้า 3 -->
+    <div class="page">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <img src="https://scontent.fbkk30-1.fna.fbcdn.net/v/t1.6435-9/31123183_1230926897038564_8773625842124193792_n.jpg?_nc_cat=101&cb=99be929b-fc739e1c&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHm1ft8hSPx5RfADCMFmrD_t28nz0GbrLO3byfPQZuss5DNswBuUhnyJbk0xKDeOOYDvCUJf33cFNvVF1azqhrd&_nc_ohc=nK0fFjY7c_gQ7kNvwHrz46W&_nc_oc=AdlYbP-hUXKbx4GeMeMxmMnzABr9_5q4bZBq9Ot9dWBAt5gVWm9R78kBQdpFDxbTn6t9ACJGnvcGWpWP8EjCJouV&_nc_zt=23&_nc_ht=scontent.fbkk30-1.fna&_nc_gid=t6Sb4USKVTUMTkRzusAr7g&oh=00_AfVOO0RPcUu_0Dyx39sysJw3GGuof_YP0XlBD_APBSic_A&oe=68C21295&_nc_ee=1" alt="">
+            <img src="https://scontent.fbkk30-1.fna.fbcdn.net/v/t39.30808-6/480841124_3487578198040078_998332690452497146_n.jpg?_nc_cat=111&cb=99be929b-fc739e1c&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGCLMJnJkwfuvFZYcVCts_xqW9Xaq9KaTGpb1dqr0ppMUs_pbgB08C6FbHSAMefyrusQnLmqTl_1ajTdhRu53GZ&_nc_ohc=X4G4dVZk9PYQ7kNvwGmvFW8&_nc_oc=Adlv_so_zxoPneg1qI0Aaa3w6sHr_YbBS68gOe11g4b959QX_pVp6c_mdxxjTEihD7VGS1cKyWGwA70Xy2L6NnGM&_nc_zt=23&_nc_ht=scontent.fbkk30-1.fna&_nc_gid=miSVZLCOmQxHTClw7cqqUA&oh=00_AfVuAkGHothaB_rsDgcb29UxpIcCcGDKVAC1Mpb29GDOsQ&oe=68A08713&_nc_ee=1" alt="">
+            <img src="https://scontent.fbkk30-1.fna.fbcdn.net/v/t39.30808-6/510489403_3639512276180002_3377360495577770327_n.jpg?_nc_cat=105&cb=99be929b-fc739e1c&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG5vOjONFZZrMwbfwGettiu4L-MZe6dhGngv4xl7p2EaaPawFvXm6FxZy8MKX4rDfMU_i7Pez1PhYqMOtkWtfpV&_nc_ohc=Vk5Mw5i4to4Q7kNvwEi6t_c&_nc_oc=Adn3K0x8ajPc6E7wumo3lqz130zC5NBcvmUtR7znRkDk5-lhawBphWqA8rjBEx6pHBC2gARnvdWSqd7qE-huSsra&_nc_zt=23&_nc_ht=scontent.fbkk30-1.fna&_nc_gid=kk53oJt_5nL4nBhkZWtkPg&oh=00_AfVnbqSFRr60GgMqTJ1CZBXQsR__IAgQ3FxF6_2-0y0N6w&oe=68A0831D&_nc_ee=1" alt="">
+            <img src="https://scontent.fbkk30-1.fna.fbcdn.net/v/t39.30808-6/506803340_3629382893859607_1019214527749969773_n.jpg?_nc_cat=105&cb=99be929b-fc739e1c&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeG5wc2ElD9dIYSUR9SvzPbALVr6TgFKx74tWvpOAUrHvl2An9_bLV7jdOmP__ivXTvgNnuEJ9N1BKo8lrBffPK5&_nc_ohc=Kbn0x37USCUQ7kNvwHMgohQ&_nc_oc=AdnDlIaUgExK15-kkhwz_ZEvycQsCUQQ7zo0PMf2JgnxOwl8KVTaVZ-bUKtO2HhFDlGtPY4WvzwzooZRTI7-7mhv&_nc_zt=23&_nc_ht=scontent.fbkk30-1.fna&_nc_gid=_qhshd1bRK50cRk73rY48A&oh=00_AfUEff3nG5t-BBqOc7kX_9YXgxfR_7ZC_dk5rstccBSCJA&oe=68A0518B" alt="">
+        </div>
+    </div>
+
+    <!-- ปุ่ม -->
+    <div class="button-container">
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+    </div>
+</div>
+
+<script>
+    const pages = document.querySelectorAll('.page');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    let currentPage = 0;
+
+    function showPage(index) {
+        pages.forEach((page, i) => {
+            page.classList.toggle('active', i === index);
+        });
+
+        if (index === 0) {
+            prevBtn.style.display = 'none';
+            nextBtn.style.display = 'inline-block';
+        } else if (index === pages.length - 1) {
+            nextBtn.style.display = 'none';
+            prevBtn.style.display = 'inline-block';
+        } else {
+            prevBtn.style.display = 'inline-block';
+            nextBtn.style.display = 'inline-block';
+        }
+    }
+
+    nextBtn.addEventListener('click', () => {
+        if (currentPage < pages.length - 1) {
+            currentPage++;
+            showPage(currentPage);
+        }
+    });
+
+    prevBtn.addEventListener('click', () => {
+        if (currentPage > 0) {
+            currentPage--;
+            showPage(currentPage);
+        }
+    });
+
+    showPage(currentPage);
+    
+</script>
+
+</body>
+</html>
